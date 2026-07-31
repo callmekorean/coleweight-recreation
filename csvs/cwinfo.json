@@ -182,6 +182,12 @@
         "nameStringed": "Umber",
         "category": "collection"
     },
+	{
+        "cost": 350,
+        "path": ["collection", "TIMITE"],
+        "nameStringed": "Timite",
+        "category": "collection"
+    },
     {
         "cost": 3,
         "path": ["bestiary", "kills", "scatha_10"],
